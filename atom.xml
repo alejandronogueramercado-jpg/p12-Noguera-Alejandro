@@ -1,72 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://w3.org" xml:lang="es">
-  <id>https://github.io</id>
+<feed xmlns="www.http://w3.org/2005/Atom" xml:lang="es">
+  <id>https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/</id>
   <title>Zona Deportiva</title>
   <subtitle>Fichajes y análisis de la jornada deportiva</subtitle>
   <updated>2027-01-03T18:00:00+01:00</updated>
   <author>
     <name>Alejandro Noguera</name>
   </author>
-  <link href="https://github.io" rel="alternate" type="text/html"/>
-  <link href="https://github.io" rel="self" type="application/atom+xml"/>
+  <link href="https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/" rel="alternate" type="text/html"/>
+  <link href="https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/atom.xml" rel="self" type="application/atom+xml"/>
 
   <entry>
-    <id>https://github.io</id>
+    <id>https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2027-01-03-arranque-dakar-mercado-enero.html</id>
     <title>Arranca el Rally Dakar y se abre el mercado de enero</title>
     <updated>2027-01-03T18:00:00+01:00</updated>
     <published>2027-01-03T18:00:00+01:00</published>
-    <link href="https://github.io" rel="alternate" type="text/html"/>
+    <link href="https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2027-01-03-arranque-dakar-mercado-enero.html" rel="alternate" type="text/html"/>
     <summary>El nuevo año deportivo comienza con el inicio del Rally Dakar en el desierto y la apertura oficial del mercado invernal de fichajes en Europa.</summary>
     <content type="html">&lt;p&gt;El nuevo año deportivo comienza con el inicio del Rally Dakar en el desierto y la apertura oficial del mercado invernal de fichajes en Europa.&lt;/p&gt;</content>
   </entry>
 
   <entry>
-    <id>https://github.io</id>
+    <id>https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-29-resumen-deportivo-2026.html</id>
     <title>Lo mejor que nos deja el deporte en 2026</title>
     <updated>2026-12-29T18:00:00+01:00</updated>
     <published>2026-12-29T18:00:00+01:00</published>
-    <link href="https://github.io" rel="alternate" type="text/html"/>
+    <link href="https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-29-resumen-deportivo-2026.html" rel="alternate" type="text/html"/>
     <summary>Repasamos los momentos más destacados y las grandes actuaciones que nos deja el deporte nacional e internacional en 2026.</summary>
     <content type="html">&lt;p&gt;Repasamos los momentos más destacados y las grandes actuaciones que nos deja el deporte nacional e internacional en 2026.&lt;/p&gt;</content>
   </entry>
 
   <entry>
-    <id>https://github.io</id>
-    <title>Previa del Boxing Day en la Premier League</title>
+    <id>https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-24-previa-boxing-day.html</id>
+    <title>Todo listo para el maratón del Boxing Day</title>
     <updated>2026-12-24T18:00:00+01:00</updated>
     <published>2026-12-24T18:00:00+01:00</published>
-    <link href="https://github.io" rel="alternate" type="text/html"/>
+    <link href="https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-24-previa-boxing-day.html" rel="alternate" type="text/html"/>
     <summary>Analizamos los encuentros más destacados de la jornada navideña del fútbol inglés y cómo llegan los equipos a este tramo clave.</summary>
     <content type="html">&lt;p&gt;Analizamos los encuentros más destacados de la jornada navideña del fútbol inglés y cómo llegan los equipos a este tramo clave.&lt;/p&gt;</content>
   </entry>
 
   <entry>
-    <id>https://github.io</id>
+    <id>https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-21-rumores-mercado-invierno.html</id>
     <title>Los primeros rumores del mercado de invierno</title>
     <updated>2026-12-21T18:00:00+01:00</updated>
     <published>2026-12-21T18:00:00+01:00</published>
-    <link href="https://github.io" rel="alternate" type="text/html"/>
+    <link href="https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-21-rumores-mercado-invierno.html" rel="alternate" type="text/html"/>
     <summary>A pocos días de que se abra la ventana de transferencias de enero, los grandes clubes europeos preparan sus primeros movimientos.</summary>
     <content type="html">&lt;p&gt;A pocos días de que se abra la ventana de transferencias de enero, los grandes clubes europeos preparan sus primeros movimientos.&lt;/p&gt;</content>
   </entry>
 
   <entry>
-    <id>https://github.io</id>
+    <id>https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-16-baloncesto-navidad.html</id>
     <title>Navidad de alto voltaje en la NBA y la Euroliga</title>
     <updated>2026-12-16T20:00:00+01:00</updated>
     <published>2026-12-16T20:00:00+01:00</published>
-    <link href="https://github.io" rel="alternate" type="text/html"/>
+    <link href="https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-16-baloncesto-navidad.html" rel="alternate" type="text/html"/>
     <summary>El baloncesto no descansa en estas fechas con los duelos navideños de la NBA y el cierre de la primera vuelta en la Euroliga.</summary>
     <content type="html">&lt;p&gt;El baloncesto no descansa en estas fechas con los duelos navideños de la NBA y el cierre de la primera vuelta en la Euroliga.&lt;/p&gt;</content>
   </entry>
 
   <entry>
-    <id>https://github.io</id>
+    <id>https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-16-futbol-navidad.html</id>
     <title>Las citas clave del fútbol en Navidad</title>
     <updated>2026-12-16T20:00:00+01:00</updated>
     <published>2026-12-16T20:00:00+01:00</published>
-    <link href="https://github.io" rel="alternate" type="text/html"/>
+    <link href="https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-16-futbol-navidad.html" rel="alternate" type="text/html"/>
     <summary>Repasamos la tradicional jornada del Boxing Day en la Premier League y los primeros movimientos del mercado de invierno.</summary>
     <content type="html">&lt;p&gt;Repasamos la tradicional jornada del Boxing Day en la Premier League y los primeros movimientos del mercado de invierno.&lt;/p&gt;</content>
   </entry>
 </feed>
+

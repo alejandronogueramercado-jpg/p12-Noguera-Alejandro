@@ -1,57 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://w3.org">
+<rss version="2.0" xmlns:atom="www.http://w3.org/2005/Atom">
   <channel>
     <title>Zona Deportiva</title>
-    <link>https://github.io</link>
+    <link>https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/</link>
     <description>Fichajes y análisis de la jornada deportiva</description>
     <language>es-es</language>
     <lastBuildDate>Sun, 03 Jan 2027 18:00:00 +0100</lastBuildDate>
-    <atom:link href="https://github.io" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/rss.xml" rel="self" type="application/rss+xml"/>
 
     <item>
       <title>Arranca el Rally Dakar y se abre el mercado de enero</title>
-      <link>https://github.io</link>
-      <guid isPermaLink="true">https://github.io</guid>
+      <link>https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2027-01-03-arranque-dakar-mercado-enero.html</link>
+      <guid isPermaLink="true">https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2027-01-03-arranque-dakar-mercado-enero.html</guid>
       <pubDate>Sun, 03 Jan 2027 18:00:00 +0100</pubDate>
       <description><![CDATA[<p>El nuevo año deportivo comienza con el inicio del Rally Dakar en el desierto y la apertura oficial del mercado invernal de fichajes en Europa.</p>]]></description>
     </item>
 
     <item>
       <title>Lo mejor que nos deja el deporte en 2026</title>
-      <link>https://github.io</link>
-      <guid isPermaLink="true">https://github.io</guid>
+      <link>https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-29-resumen-deportivo-2026.html</link>
+      <guid isPermaLink="true">https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-29-resumen-deportivo-2026.html</guid>
       <pubDate>Tue, 29 Dec 2026 18:00:00 +0100</pubDate>
       <description><![CDATA[<p>Repasamos los momentos más destacados y las grandes actuaciones que nos deja el deporte nacional e internacional en 2026.</p>]]></description>
     </item>
 
     <item>
-      <title>Previa del Boxing Day en la Premier League</title>
-      <link>https://github.io</link>
-      <guid isPermaLink="true">https://github.io</guid>
+      <title>Todo listo para el maratón del Boxing Day</title>
+      <link>https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-24-previa-boxing-day.html</link>
+      <guid isPermaLink="true">https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-24-previa-boxing-day.html</guid>
       <pubDate>Thu, 24 Dec 2026 18:00:00 +0100</pubDate>
       <description><![CDATA[<p>Analizamos los encuentros más destacados de la jornada navideña del fútbol inglés y cómo llegan los equipos a este tramo clave.</p>]]></description>
     </item>
 
     <item>
       <title>Los primeros rumores del mercado de invierno</title>
-      <link>https://github.io</link>
-      <guid isPermaLink="true">https://github.io</guid>
+      <link>https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-21-rumores-mercado-invierno.html</link>
+      <guid isPermaLink="true">https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-21-rumores-mercado-invierno.html</guid>
       <pubDate>Mon, 21 Dec 2026 18:00:00 +0100</pubDate>
       <description><![CDATA[<p>A pocos días de que se abra la ventana de transferencias de enero, los grandes clubes europeos preparan sus primeros movimientos.</p>]]></description>
     </item>
 
     <item>
       <title>Navidad de alto voltaje en la NBA y la Euroliga</title>
-      <link>https://github.io</link>
-      <guid isPermaLink="true">https://github.io</guid>
+      <link>https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-16-baloncesto-navidad.html</link>
+      <guid isPermaLink="true">https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-16-baloncesto-navidad.html</guid>
       <pubDate>Wed, 16 Dec 2026 20:00:00 +0100</pubDate>
       <description><![CDATA[<p>El baloncesto no descansa en estas fechas con los duelos navideños de la NBA y el cierre de la primera vuelta en la Euroliga.</p>]]></description>
     </item>
 
     <item>
       <title>Las citas clave del fútbol en Navidad</title>
-      <link>https://github.io</link>
-      <guid isPermaLink="true">https://github.io</guid>
+      <link>https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-16-futbol-navidad.html</link>
+      <guid isPermaLink="true">https://alejandronogueramercado-jpg.github.io/p12-Noguera-Alejandro/entradas/2026-12-16-futbol-navidad.html</guid>
       <pubDate>Wed, 16 Dec 2026 20:00:00 +0100</pubDate>
       <description><![CDATA[<p>Repasamos la tradicional jornada del Boxing Day en la Premier League y los primeros movimientos del mercado de invierno.</p>]]></description>
     </item>
